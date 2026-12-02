@@ -54,7 +54,7 @@ Download the task dataset:
 
 ```bash
 .venv/bin/hf download Lego-X/LegoReview-Task --repo-type dataset \
-  --revision 6afe3c0d881b3e8ef369264c98e0d9b283e7ce96 \
+  --revision abb5bc51bb55a62b77e081a2328926eb616e939a \
   --local-dir data/legoreview-task
 ```
 
@@ -95,7 +95,7 @@ The [evaluation guide](docs/evaluation.md) supports an OpenAI-compatible API or 
 
 ```bash
 .venv/bin/hf download Lego-X/LegoReview-Bench --repo-type dataset \
-  --revision 131944ee4b53d0728d2257351baa54d5d972675c \
+  --revision b8cc5924d9da851e9f2975515cd452d062f3058d \
   --local-dir data/legoreview-bench
 
 .venv/bin/python -m benchmark_eval.smoke \
@@ -136,7 +136,7 @@ See [the script map](scripts/README.md) for individual entry points.
 
 ## Citation
 
-If you use LegoReview, please cite [LegoReview](https://arxiv.org/abs/2612.00862) and [SWE-Review](https://arxiv.org/abs/2607.06065):
+If you use our code, data, or model, please cite the two papers below.
 
 ```bibtex
 @misc{wang2026legoreviewscalingcodereview,

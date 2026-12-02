@@ -16,7 +16,7 @@ export LITELLM_BIN_DIR="$PWD/.venv-proxy/bin"
 
 ```bash
 .venv/bin/hf download Lego-X/LegoReview-Bench --repo-type dataset \
-  --revision 131944ee4b53d0728d2257351baa54d5d972675c \
+  --revision b8cc5924d9da851e9f2975515cd452d062f3058d \
   --local-dir data/legoreview-bench
 ```
 

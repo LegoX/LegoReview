@@ -18,7 +18,7 @@ Run all commands from the repository root.
   --input-parquet data/legoreview-task/data/defect/*.parquet data/legoreview-task/data/clean/*.parquet \
   --task-index outputs/example/teacher-tasks/shard1.jsonl outputs/example/teacher-tasks/shard2.jsonl \
   --source-repo Lego-X/LegoReview-Task \
-  --source-revision 6afe3c0d881b3e8ef369264c98e0d9b283e7ce96 \
+  --source-revision abb5bc51bb55a62b77e081a2328926eb616e939a \
   --output-dir outputs/example/reference-inputs
 .venv/bin/python scripts/pipeline/prepare_rollout_staging.py \
   --tasks-root outputs/example/teacher-tasks --shard 1 \

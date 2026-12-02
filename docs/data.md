@@ -17,19 +17,19 @@ Download the resources needed for your workflow:
 
 ```bash
 .venv/bin/hf download Lego-X/LegoReview-Task --repo-type dataset \
-  --revision 6afe3c0d881b3e8ef369264c98e0d9b283e7ce96 \
+  --revision abb5bc51bb55a62b77e081a2328926eb616e939a \
   --local-dir data/legoreview-task
 
 .venv/bin/hf download Lego-X/LegoReview-Traj --repo-type dataset \
-  --revision 3cfe949804445e15f40946407e17ca386c27020a \
+  --revision c212107379a2d4b7d9eb00cd034e17e660a1bb23 \
   --local-dir data/legoreview-traj
 
 .venv/bin/hf download Lego-X/LegoReview-Bench --repo-type dataset \
-  --revision 131944ee4b53d0728d2257351baa54d5d972675c \
+  --revision b8cc5924d9da851e9f2975515cd452d062f3058d \
   --local-dir data/legoreview-bench
 
 .venv/bin/hf download Lego-X/LegoReview-35B-A3B \
-  --revision 3049fcd75136b3e2e23cd54243fc148fcd7f689f \
+  --revision 958cdba43a29f7c12b8a30d3ed09dc66819bbfbe \
   --local-dir models/legoreview-35b-a3b
 ```
 
@@ -54,5 +54,5 @@ Use `trainable` for reviewer training (59,338 trajectories).
 
 The `default` configuration has one `test` split in `data/test.parquet`. Each
 of its 75 rows pairs a review task with its reference findings. The download
-includes source bundles and `protocol/instruction.md` to restore each task. See the [schema](https://huggingface.co/datasets/Lego-X/LegoReview-Bench/blob/131944ee4b53d0728d2257351baa54d5d972675c/SCHEMA.md)
+includes source bundles and `protocol/instruction.md` to restore each task. See the [schema](https://huggingface.co/datasets/Lego-X/LegoReview-Bench/blob/b8cc5924d9da851e9f2975515cd452d062f3058d/SCHEMA.md)
 and [evaluation guide](evaluation.md) for details.
