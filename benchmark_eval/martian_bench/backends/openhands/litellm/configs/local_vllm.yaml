@@ -1,0 +1,19 @@
+# OpenHands-only LiteLLM proxy -> one local OpenAI-compatible vLLM server.
+# The launcher requires OH_UPSTREAM_MODEL and supplies safe defaults for the
+# unauthenticated local endpoint.
+model_list:
+  - model_name: "*"
+    litellm_params:
+      model: "os.environ/OH_UPSTREAM_MODEL"
+      api_base: "os.environ/OH_UPSTREAM_BASE_URL"
+      api_key: "os.environ/OH_UPSTREAM_API_KEY"
+
+general_settings:
+  disable_spend_logs: true
+
+litellm_settings:
+  drop_params: true
+  callbacks:
+    - "trajectory_logger.trajectory_logger"
+    - "codereview_sanitizer.codereview_sanitizer"
+

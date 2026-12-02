@@ -1,0 +1,4 @@
+# The publication targets LegoReview-Bench. Model sampling/budgets are inherited.
+extends: frontier_api.yaml
+frontier:
+  benchmarks: [bm100]

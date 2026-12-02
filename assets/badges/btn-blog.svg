@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 26" width="66" height="26">
+  <rect x="0.5" y="0.5" width="65" height="25" rx="6.5" fill="#f5f3ef" stroke="#e3ded5"/>
+  <g transform="translate(10, 6.5) scale(0.54)" fill="none" stroke="#787169" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></g>
+  <text x="27" y="17" font-family="Helvetica Neue, -apple-system, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="-0.1" fill="#3b3733">Blog</text>
+</svg>

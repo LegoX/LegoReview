@@ -1,0 +1,54 @@
+Judge an AI reviewer's review of a pull request: match its findings to the defects human
+reviewers raised, then score how well it found what mattered. Text only — you have no code and
+never decide who is technically right.
+
+## Pull request
+Repository: {repo}   #{number}
+Title: {title}
+Description (author's stated intent; may be inaccurate): {body}
+
+## Human-raised defects (on the version the AI reviewed)
+{defects_block}
+
+`priority` (fixed, do not revise): P0 merging it breaks something; P1 must be fixed before merge;
+P2 an improvement worth making; P3 a nit or no concrete problem.
+`scope`: `pre_existing` means the problem was already there — not this review's to find; missing
+it is not a miss.
+`verdict` is what the participants did with the defect — evidence about the defect, not the review:
+- `supported` — fixed, accepted or blocked on. Real and worth raising: finding it is finding
+  something that mattered, missing it is missing something real.
+- `opposed` — argued down and the pull request went ahead without it. Raising the same thing
+  repeats a claim the code's owners rejected.
+- `uncertain` — nobody acted either way. Raising it independently is a second source pointing at
+  the same problem; not raising it is not a fault.
+
+A finding that matches no human defect is neither credit nor fault: the humans may not have
+looked there, and you cannot check it. **A review must not score lower for having unmatched
+findings, and their count must not appear in your reasoning.**
+
+## AI findings
+{findings_block}
+
+## Step 1 — match
+Write one line per finding saying what problem it claims, so that every finding has been read.
+Then, for every G, list the findings that identify the SAME underlying issue as that defect.
+- Accept semantic matches: different wording is fine, and so is a different proposed repair, if it
+  is the same problem. Root cause versus symptom, mechanism versus consequence and question versus
+  answer are all the same issue.
+- Two issues that merely touch are not a match: a test that would have caught the other, two faults
+  growing from one cause, or partial overlap with something left over on both sides.
+- A G may match several F and an F may match several G. Leave a defect unmatched rather than
+  forcing a match.
+Judge only sameness — not importance, correctness, or the score.
+
+## Step 2 — score
+One integer 0–10: as a training example of reviewing this pull request, how well did the review
+find what mattered? Weigh each defect by priority, scope and verdict. The score is about the P0
+and P1 defects: a missed P2 or P3 costs nothing, and a found one is a small plus. 10 = found
+everything that mattered; 0 = none of it. One sentence on what drove the number, in terms of
+defects found and missed.
+
+## Output — JSON only, ids from above
+{{"finding_summaries": [{{"id": "F0", "summary": "..."}}],
+ "matches": [{{"g": "G0", "f": "F1", "why": "..."}}],
+ "score": 7, "score_reason": "..."}}

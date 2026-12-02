@@ -1,0 +1,38 @@
+# Local environments and credentials
+.venv*/
+.env
+.env.*
+!.env.example
+.secrets/
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+# Generated artifacts
+data/
+outputs/
+results/
+jobs/
+harbor/scripts/serve_llm/trajectories/
+*.parquet
+*.sqlite*
+*.log
+*.egg-info/
+dist/
+build/
+# Local endpoint configurations
+configs/*.local.yaml
+*.local.json
+!website/**
+
+third_party/legoflow_trace_crafter/**
+third_party/crafter_installation.json
+.external/
+
+/models/
+*.safetensors

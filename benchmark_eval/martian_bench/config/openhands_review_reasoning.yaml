@@ -1,0 +1,11 @@
+extends: openhands_review.yaml
+
+run:
+  nonstandard_reason: "Review runtime + reasoning parser + reasoning_content replay (reasoning kept in history)"
+
+agent:
+  send_reasoning_content_models: [deepseek, qwen3, crv2]
+
+deployment:
+  vllm:
+    reasoning_parser: qwen3

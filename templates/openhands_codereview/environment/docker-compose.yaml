@@ -1,0 +1,7 @@
+# Docker Compose override for OpenHands SDK code review tasks
+# - Adds host.docker.internal mapping so container can reach LiteLLM proxy on host
+# - No NET_ADMIN needed (no iptables isolation for OpenHands)
+services:
+  main:
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

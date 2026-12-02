@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 26" width="84" height="26">
+  <rect x="0.5" y="0.5" width="83" height="25" rx="6.5" fill="#f5f3ef" stroke="#e3ded5"/>
+  <g transform="translate(10, 6.5) scale(0.54)" fill="none" stroke="#787169" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11H5V7h4v4zm0 0c0 3-1 5-4 6M19 11h-4V7h4v4zm0 0c0 3-1 5-4 6"/></g>
+  <text x="27" y="17" font-family="Helvetica Neue, -apple-system, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="-0.1" fill="#3b3733">Citation</text>
+</svg>

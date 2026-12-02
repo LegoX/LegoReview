@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 73 26" width="73" height="26">
+  <rect x="0.5" y="0.5" width="72" height="25" rx="6.5" fill="#a64b2b" stroke="#a64b2b"/>
+  <g transform="translate(10, 6.5) scale(0.54)" fill="none" stroke="#f5ddd3" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></g>
+  <text x="27" y="17" font-family="Helvetica Neue, -apple-system, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="-0.1" fill="#fafaf8">Paper</text>
+</svg>

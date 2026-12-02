@@ -1,0 +1,8 @@
+extends: openhands.yaml
+
+run:
+  reasoning_effort: max
+
+deployment:
+  vllm:
+    version: 0.27.1

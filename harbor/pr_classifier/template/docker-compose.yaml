@@ -1,0 +1,17 @@
+services:
+  main:
+    working_dir: /workspace
+    # Docker's init forwards TERM to the idle child once the agent and the
+    # verifier are done; a bare long-lived PID 1 would ignore it.
+    init: true
+    # Simpler than the previous task, which had to copy a form for the agent to
+    # edit: here the input is read-only and the agent writes a new file beside
+    # it, so nothing has to be prepared for it and there is no way to begin from
+    # something already touched.
+    command: ["sh", "-c", "chown agent:agent /workspace && exec sleep infinity"]
+    stop_grace_period: 1s
+    volumes:
+      - type: bind
+        source: ./input
+        target: /workspace/input
+        read_only: true

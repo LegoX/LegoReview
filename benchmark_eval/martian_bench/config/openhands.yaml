@@ -1,0 +1,7 @@
+extends: default.yaml
+scaffold: openhands
+
+backend:
+  type: litellm
+  litellm:
+    enabled: true

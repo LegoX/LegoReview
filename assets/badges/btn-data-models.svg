@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 26" width="122" height="26">
+  <rect x="0.5" y="0.5" width="121" height="25" rx="6.5" fill="#f5f3ef" stroke="#e3ded5"/>
+  <g transform="translate(10, 6.5) scale(0.54)" fill="none" stroke="#787169" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g>
+  <text x="27" y="17" font-family="Helvetica Neue, -apple-system, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="-0.1" fill="#3b3733">Data &amp; Models</text>
+</svg>

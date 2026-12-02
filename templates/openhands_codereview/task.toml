@@ -1,0 +1,19 @@
+[metadata]
+author_name = "LegoReview"
+author_email = "lego-review@example.invalid"
+difficulty = "{difficulty}"
+category = "code-review"
+tags = ["code-review", "openhands-sdk", "review"]
+
+[verifier]
+timeout_sec = {max_timeout}
+
+[agent]
+timeout_sec = {max_timeout}
+user = 0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory = '4G'
+storage = '10G'

@@ -1,0 +1,22 @@
+{
+  "schema": "lego-review.artifacts",
+  "collection": "https://huggingface.co/collections/Lego-X/legoreview-6ae3817be62c45404407dfdb",
+  "datasets": [
+    {
+      "repo_id": "Lego-X/LegoReview-Task",
+      "revision": "6afe3c0d881b3e8ef369264c98e0d9b283e7ce96"
+    },
+    {
+      "repo_id": "Lego-X/LegoReview-Traj",
+      "revision": "3cfe949804445e15f40946407e17ca386c27020a"
+    },
+    {
+      "repo_id": "Lego-X/LegoReview-Bench",
+      "revision": "131944ee4b53d0728d2257351baa54d5d972675c"
+    }
+  ],
+  "model": {
+    "repo_id": "Lego-X/LegoReview-35B-A3B",
+    "revision": "3049fcd75136b3e2e23cd54243fc148fcd7f689f"
+  }
+}

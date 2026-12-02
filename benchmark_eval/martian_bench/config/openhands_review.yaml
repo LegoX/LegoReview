@@ -1,0 +1,16 @@
+extends: openhands_standard.yaml
+
+run:
+  max_iterations: 500
+  agent_timeout_multiplier: 4.5
+
+paths:
+  task_dir: benchmark_eval/martian_bench/results/tasks_review_trainaligned
+  prompt: templates/openhands_codereview/instruction.md
+
+runtime:
+  image: jierun/c-oh-sdk-1.33.0:v0.1
+  root: /opt/oh-sdk
+
+agent:
+  required_output: null

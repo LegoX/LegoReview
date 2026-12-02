@@ -1,0 +1,8 @@
+# Portable metadata for the unchanged serve_ckpt.sh TP2 x DP2 recipe.
+extends: openhands_review_context.yaml
+
+deployment:
+  vllm:
+    tensor_parallel_size: 2
+    data_parallel_size: 2
+    gpu_memory_utilization: 0.88

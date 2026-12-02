@@ -1,0 +1,15 @@
+extends: openhands_review_context.yaml
+
+run:
+  concurrency: 4
+
+agent:
+  import_path: benchmark_eval.martian_bench.runners.frontier_openhands:FrontierOpenHandsSDK
+  http_timeout_seconds: 900
+
+frontier:
+  benchmarks: [martian, bm100]
+
+preflight:
+  require_reasoning: true
+  probe_timeout_sec: 60

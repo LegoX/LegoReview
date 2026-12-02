@@ -1,0 +1,37 @@
+schema_version = "1.1"
+
+[task]
+name = "lego-review/classify-{slug}"
+description = "Classify the messages and defects of {repo} #{number}."
+authors = []
+keywords = ["pr-classifier", "code-aware", "agentic"]
+
+[metadata]
+author_name = "Lego-Review"
+difficulty = "medium"
+category = "pr-classification"
+tags = ["one-pr-one-task", "diffs-attached"]
+
+[verifier]
+timeout_sec = 120.0
+user = 0
+
+[agent]
+timeout_sec = {agent_timeout_sec}
+user = "agent"
+
+[environment]
+docker_image = "{image}"
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = true
+mcp_servers = []
+
+[verifier.env]
+
+[environment.env]
+
+[solution.env]

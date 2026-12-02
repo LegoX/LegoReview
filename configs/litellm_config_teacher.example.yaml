@@ -1,0 +1,29 @@
+# Copy to configs/litellm_config_<name>.yaml and point api_base at your teacher.
+# Then the proxy launcher loads it (set PYTHONPATH to harbor/scripts/serve_llm).
+#
+# Container LLM_API_KEY is general_settings.master_key, NOT the upstream key.
+# Upstream key is CR_DS_API_KEY in the LiteLLM process environment.
+
+model_list:
+  - model_name: "deepseek-v4-flash-0731"
+    litellm_params:
+      model: "openai/deepseek-v4-flash-0731"
+      api_base: "https://YOUR_TEACHER_HOST/v1"
+      api_key: "os.environ/CR_DS_API_KEY"
+  - model_name: "openai/deepseek-v4-flash-0731"
+    litellm_params:
+      model: "openai/deepseek-v4-flash-0731"
+      api_base: "https://YOUR_TEACHER_HOST/v1"
+      api_key: "os.environ/CR_DS_API_KEY"
+
+general_settings:
+  master_key: "dummy-key-codereview"
+  disable_spend_logs: true
+
+litellm_settings:
+  # drop_params:false + openai/deepseek → 400 on reasoning_effort.
+  # sanitizer promotes thinking / reasoning_effort into extra_body.
+  drop_params: true
+  callbacks:
+    - "trajectory_logger.trajectory_logger"
+    - "codereview_sanitizer.codereview_sanitizer"

@@ -1,0 +1,9 @@
+**
+!harbor/
+!harbor/classifier/
+!harbor/classifier/Dockerfile
+!harbor/classifier/patch_reasoning.py
+!harbor/classifier/runtime/
+!harbor/classifier/runtime/run_classifier.py
+!requirements/
+!requirements/classifier.txt
