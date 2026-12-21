@@ -7,7 +7,7 @@
 
 <p align="center">Scaling Code Review Data with Verification from Pull Request Histories</p>
 
-<p align="center"><a href="https://arxiv.org/abs/2612.00862"><img src="assets/badges/btn-paper.svg?sha=8ffcc6a9e7c9" height="28" alt="Paper"></a> <a href="https://intellegox.net"><img src="assets/badges/btn-blog.svg" height="28" alt="Blog"></a> <a href="https://huggingface.co/collections/Lego-X/legoreview-6ae3817be62c45404407dfdb"><img src="assets/badges/btn-data-models.svg" height="28" alt="Data &amp; Models"></a> <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Bench"><img src="assets/badges/btn-benchmark.svg" height="28" alt="Benchmark"></a> <a href="#citation"><img src="assets/badges/btn-citation.svg" height="28" alt="Citation"></a></p>
+<p align="center"><a href="https://arxiv.org/abs/2612.00862"><img src="assets/badges/btn-paper.svg?sha=8ffcc6a9e7c9" height="28" alt="Paper"></a> <a href="https://intellegox.net/blog/legoreview/"><img src="assets/badges/btn-blog.svg" height="28" alt="Blog"></a> <a href="https://huggingface.co/collections/Lego-X/legoreview-6ae3817be62c45404407dfdb"><img src="assets/badges/btn-data-models.svg" height="28" alt="Data &amp; Models"></a> <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Bench"><img src="assets/badges/btn-benchmark.svg" height="28" alt="Benchmark"></a> <a href="#citation"><img src="assets/badges/btn-citation.svg" height="28" alt="Citation"></a></p>
 
 <p align="center">
   <img src="assets/teaser.png" width="1000" alt="LegoReview overview: verification from PR histories, review data at scale, and training gains for review and coding.">
